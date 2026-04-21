@@ -17,6 +17,15 @@ A comprehensive collection of learning materials curated by **[Dhruv Jain](https
 ---
 
 ## Beginner Friendly
+---
+
+## Git & Open Source
+
+| Resource | Description |
+|----------|-------------|
+| [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) | A Specification For Writing Standardized, Meaningful Commit Messages |
+
+---
 
 | Channel | Description |
 |---------|-------------|
@@ -95,7 +104,6 @@ A comprehensive collection of learning materials curated by **[Dhruv Jain](https
 | [IBM Technology](https://www.youtube.com/@IBMTechnology) | AI, automation, cybersecurity, data science, DevOps, and quantum computing |
 | [Kunal Kushwaha](https://www.youtube.com/@KunalKushwaha) | DevOps, open source, and cloud-native technologies |
 
----
 
 ## 💡 Tips for Success
 
